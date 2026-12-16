@@ -1,0 +1,9 @@
+{
+  "name": "storefront-a11y-audit",
+  "version": "0.1.0",
+  "description": "Accessibility (WCAG 2.2 AA) and mobile speed snapshot for online stores",
+  "type": "module",
+  "bin": { "storefront-a11y-audit": "audit.mjs" },
+  "license": "MIT",
+  "dependencies": { "@axe-core/playwright": "^4.10.0", "playwright": "^1.50.0" }
+}
